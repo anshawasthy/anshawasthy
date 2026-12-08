@@ -1,19 +1,13 @@
-<img align="right" width="190" src="https://ansh.awasthy.me/avatar-dots.webp" alt="Dot portrait of Ansh Awasthy" />
-
 # Hi, I'm Ansh 👋
 
 [![Typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=F07A35&background=00000000&vCenter=true&width=460&height=32&lines=Full-stack%20developer;AI-native%20products;Secure%20web%20apps;If%20it%20can%20be%20built%2C%20I'll%20figure%20it%20out.)](https://ansh.awasthy.me)
 
-Full-stack developer from **New Delhi** building **AI-native products** and **secure web apps** with React, Next.js, Node.js and TypeScript. Most recently I built **[Ardra](https://ardra.app)**: AI code studio for Mac and Windows.
+Full-stack developer building **AI-native products** and **secure web apps** with React, Next.js, Node.js and TypeScript. Most recently I built **[Ardra](https://ardra.app)**: AI code studio for Mac and Windows.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ansh.awasthy.me-f07a35?style=flat-square&labelColor=0a0a0a&logo=vercel&logoColor=white)](https://ansh.awasthy.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anshawasthy-f07a35?style=flat-square&labelColor=0a0a0a&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshawasthy/)
 [![Resume](https://img.shields.io/badge/Resume-PDF-f07a35?style=flat-square&labelColor=0a0a0a&logo=readdotcv&logoColor=white)](https://ansh.awasthy.me/Ansh_Awasthy_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-say%20hi-f07a35?style=flat-square&labelColor=0a0a0a&logo=gmail&logoColor=white)](mailto:anshawasthy9@gmail.com)
 
 > 🟠 **Open to** internships, freelance projects and collaborations.
-
-<br clear="right"/>
 
 ---
 
@@ -26,7 +20,6 @@ Full-stack developer from **New Delhi** building **AI-native products** and **se
 ```ts
 const ansh = {
   role: "Full-stack developer",
-  based: "New Delhi, India",
   focus: ["LLM integration", "multi-agent workflows", "web security"],
   latest: "Ardra: AI code studio for Mac and Windows",
   leads: "President, E-Cell, JIMS Vasant Kunj",
@@ -81,4 +74,4 @@ const ansh = {
 
 ---
 
-<p align="center"><b>Let's build something.</b> Email <a href="mailto:anshawasthy9@gmail.com">anshawasthy9@gmail.com</a>, I usually reply the same day.<br/><sub><a href="https://github.com/anshawasthy">GitHub</a> · <a href="https://www.linkedin.com/in/anshawasthy/">LinkedIn</a> · <a href="https://www.instagram.com/aawsty7/">Instagram</a> · <a href="https://ansh.awasthy.me">ansh.awasthy.me</a></sub></p>
+<p align="center"><b>Let's build something.</b> Email <a href="mailto:anshawasthy9@gmail.com">anshawasthy9@gmail.com</a>, I usually reply the same day.</p>
