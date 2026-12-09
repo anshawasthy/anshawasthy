@@ -1,4 +1,4 @@
-<a href="https://ansh.awasthy.me"><img src="assets/hero.svg" alt="Ansh Awasthy: full-stack, AI and web security. I build software that stays out of your way, from first idea to the last security check." width="100%" /></a>
+<a href="https://ansh.awasthy.me"><img src="assets/hero.svg" alt="Ansh Awasthy: full-stack, AI and web security. Full-stack developer shipping AI-native tools and web apps that hold up under attack." width="100%" /></a>
 
 <p>
 <a href="https://ansh.awasthy.me/#work"><img src="assets/btn-work.svg" alt="See the work" height="46" /></a>
@@ -6,9 +6,9 @@
 <a href="https://ansh.awasthy.me"><img src="assets/btn-site.svg" alt="ansh.awasthy.me" height="46" /></a>
 </p>
 
-<img src="assets/about.svg" alt="About: builder first, security minded. A CS grad who builds full-stack apps, AI-native tools and the security checks around them." width="100%" />
+<img src="assets/about.svg" alt="About: ships fast, breaks nothing. A CS grad who builds full-stack apps, AI-native tools and the security checks around them." width="100%" />
 
-<img src="assets/work.svg" alt="Selected work" width="100%" />
+<img src="assets/work.svg" alt="Things I’ve built" width="100%" />
 
 <a href="https://ardra.app"><img src="assets/project-1.svg" alt="01 Ardra: A cross-platform AI code studio with a multi-provider aggregator and a 4-agent workflow. Token-saving mode cut token usage by 69%; API keys are encrypted with Keychain and DPAPI." width="100%" /></a>
 
@@ -23,9 +23,11 @@
 
 <a href="https://github.com/anshawasthy?tab=repositories"><img src="assets/more.svg" alt="Everything else lives on GitHub" width="100%" /></a>
 
-<img src="assets/experience.svg" alt="Where I've shipped. Jr. Associate Tech Intern, Believ-In Tech (Jun – Aug 2026): Built 6 core modules of an HRMS project-management system with Next.js and MongoDB, with JWT, Auth.js, three OAuth providers and role-based access control. Web Security Analyst Intern, Secure Strike (Jun – Jul 2025): Pen-tested live web apps with Burp Suite, OWASP ZAP, Nmap and Nuclei, and wrote CVSS-rated, proof-of-concept reports on OWASP Top 10 findings. President, E-Cell, JIMS Vasant Kunj (Present): Lead a cross-functional team running entrepreneurship events and startup mentorship sessions; previously Joint Secretary and PR Executive." width="100%" />
+<img src="assets/experience.svg" alt="Places I've worked. Jr. Associate Tech Intern, Believ-In Tech (Jun – Aug 2026): Built 6 core modules of an HRMS project-management system with Next.js and MongoDB, with JWT, Auth.js, three OAuth providers and role-based access control. Web Security Analyst Intern, Secure Strike (Jun – Jul 2025): Pen-tested live web apps with Burp Suite, OWASP ZAP, Nmap and Nuclei, and wrote CVSS-rated, proof-of-concept reports on OWASP Top 10 findings. President, E-Cell, JIMS Vasant Kunj (Present): Lead a cross-functional team running entrepreneurship events and startup mentorship sessions; previously Joint Secretary and PR Executive." width="100%" />
 
-<img src="assets/contact.svg" alt="Stuck with a problem? Let’s build the fix. Open to internships, freelance work and collaborations." width="100%" />
+<img src="assets/streak.svg" alt="Daily GitHub contribution streak, updated every day" width="100%" />
+
+<img src="assets/contact.svg" alt="Got an idea? Let’s make it real. Open to internships, freelance work and collaborations." width="100%" />
 
 <p>
 <a href="mailto:anshawasthy9@gmail.com"><img src="assets/btn-email.svg" alt="Email anshawasthy9@gmail.com" height="46" /></a>

@@ -1,0 +1,29 @@
+name: Daily streak
+
+on:
+  schedule:
+    - cron: '35 18 * * *' # 00:05 IST
+  workflow_dispatch:
+  push:
+    paths: [scripts/streak.mjs]
+
+permissions:
+  contents: write
+
+jobs:
+  streak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/streak.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git add assets/streak.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898+github-actions[bot]@users.noreply.github.com' commit -m 'Update daily streak'
+          git push
