@@ -1,44 +1,35 @@
-Hey, I'm Ansh.
+<a href="https://ansh.awasthy.me"><img src="assets/hero.svg" alt="Ansh Awasthy: full-stack, AI and web security. I build software that stays out of your way, from first idea to the last security check." width="100%" /></a>
 
-I build AI-native products and secure web apps, mostly with React, Next.js, Node.js and TypeScript. Right now that means Ardra (AI code studio for Mac and Windows), with a 4-agent workflow whose token-saving mode cut usage by 69%.
+<p>
+<a href="https://ansh.awasthy.me/#work"><img src="assets/btn-work.svg" alt="See the work" height="46" /></a>
+<a href="https://ansh.awasthy.me/Ansh_Awasthy_Resume.pdf"><img src="assets/btn-cv.svg" alt="Download CV" height="46" /></a>
+<a href="https://ansh.awasthy.me"><img src="assets/btn-site.svg" alt="ansh.awasthy.me" height="46" /></a>
+</p>
 
-Open to internships, freelance work and collaborations. Resume · Email
+<img src="assets/about.svg" alt="About: builder first, security minded. A CS grad who builds full-stack apps, AI-native tools and the security checks around them." width="100%" />
 
-<br/>
+<img src="assets/work.svg" alt="Selected work" width="100%" />
 
-Work
+<a href="https://ardra.app"><img src="assets/project-1.svg" alt="01 Ardra: A cross-platform AI code studio with a multi-provider aggregator and a 4-agent workflow. Token-saving mode cut token usage by 69%; API keys are encrypted with Keychain and DPAPI." width="100%" /></a>
 
-2026   Jr. Associate Tech Intern, Believ-In Tech<br/> 
-<sub>Built 6 core modules of an HRMS project-management system with Next.js and MongoDB, with JWT, Auth.js, three OAuth providers and role-based access control.</sub>
+<p>
+<a href="https://notes-manager.vercel.app"><img src="assets/project-2.svg" alt="02 Notes Manager: A JWT-authenticated MERN workspace with role-based access and secure multi-user sharing. The Groq API summarises notes and turns natural-language commands into structured note actions." width="49.5%" /></a>
+<a href="https://lizzn-music.vercel.app"><img src="assets/project-3.svg" alt="03 Lizzn: A full-stack music streaming platform with authentication, artist uploads, album management and a responsive audio player." width="49.5%" /></a>
+<a href="https://postshit.vercel.app"><img src="assets/project-4.svg" alt="04 Image Posting Platform: A full-stack MERN app for posting and sharing images." width="49.5%" /></a>
+<a href="https://chalk-n-co.vercel.app"><img src="assets/project-5.svg" alt="05 Chalk &amp; Co: A React frontend focused on responsive layouts, reusable UI components and modern frontend workflows." width="49.5%" /></a>
+<a href="https://github.com/anshawasthy/project_shunyeka"><img src="assets/project-6.svg" alt="06 Payment Workflow Builder: A drag-and-drop, node-based editor for creating and managing payment workflows." width="49.5%" /></a>
+<a href="https://youtube-nu-seven.vercel.app/"><img src="assets/project-7.svg" alt="07 YouTube Clone: A responsive YouTube front-end with sidebar navigation and dynamic UI interactions." width="49.5%" /></a>
+</p>
 
-2025   Web Security Analyst Intern, Secure Strike<br/> 
-<sub>Pen-tested live web apps with Burp Suite, OWASP ZAP, Nmap and Nuclei, and wrote CVSS-rated, proof-of-concept reports on OWASP Top 10 findings.</sub>
+<a href="https://github.com/anshawasthy?tab=repositories"><img src="assets/more.svg" alt="Everything else lives on GitHub" width="100%" /></a>
 
-now   President, E-Cell, JIMS Vasant Kunj<br/> 
-<sub>Lead a cross-functional team running entrepreneurship events and startup mentorship sessions; previously Joint Secretary and PR Executive.</sub>
+<img src="assets/experience.svg" alt="Where I've shipped. Jr. Associate Tech Intern, Believ-In Tech (Jun – Aug 2026): Built 6 core modules of an HRMS project-management system with Next.js and MongoDB, with JWT, Auth.js, three OAuth providers and role-based access control. Web Security Analyst Intern, Secure Strike (Jun – Jul 2025): Pen-tested live web apps with Burp Suite, OWASP ZAP, Nmap and Nuclei, and wrote CVSS-rated, proof-of-concept reports on OWASP Top 10 findings. President, E-Cell, JIMS Vasant Kunj (Present): Lead a cross-functional team running entrepreneurship events and startup mentorship sessions; previously Joint Secretary and PR Executive." width="100%" />
 
-<br/>
+<img src="assets/contact.svg" alt="Stuck with a problem? Let’s build the fix. Open to internships, freelance work and collaborations." width="100%" />
 
-Selected projects
+<p>
+<a href="mailto:anshawasthy9@gmail.com"><img src="assets/btn-email.svg" alt="Email anshawasthy9@gmail.com" height="46" /></a>
+<a href="https://ansh.awasthy.me/Ansh_Awasthy_Resume.pdf"><img src="assets/btn-resume.svg" alt="Resume (PDF)" height="46" /></a>
+</p>
 
-Ardra — AI code studio for Mac and Windows. <sub>Electron, React, TypeScript, Zustand · live</sub><br/> 
-Notes Manager — AI workspace and notes platform. <sub>React, Node.js, Express, MongoDB · live · code</sub><br/> 
-Lizzn — Music streaming platform. <sub>React, Node.js, Express, MongoDB · live · code</sub><br/> 
-Image Posting Platform — Share and browse images. <sub>React, Node.js, Express, MongoDB · live · code</sub><br/> 
-Chalk & Co — Frontend and design-system study. <sub>React, Tailwind CSS, React Router · live · code</sub><br/> 
-Payment Workflow Builder — Node-based visual editor. <sub>React Flow, Zustand, Node.js · code</sub><br/> 
-YouTube Clone — Video browsing interface. <sub>HTML, CSS, JavaScript · live · code</sub>
-
-<br/>
-
-Toolbox
-
-<sub>FRONTEND</sub>   React, Next.js, TypeScript, JavaScript, Tailwind CSS, Zustand, React Flow<br/> 
-<sub>BACKEND</sub>   Node.js, Express, REST APIs, FastAPI, Python, MongoDB, PostgreSQL, Supabase<br/> 
-<sub>AI</sub>   LLM API integration, Multi-agent workflows, Token optimisation, Groq, OpenRouter, Claude, Cursor<br/> 
-<sub>SECURITY</sub>   OWASP Top 10, Burp Suite, OWASP ZAP, Nmap, Nuclei, JWT · OAuth · RBAC, Secure credential storage<br/> 
-<sub>TOOLS</sub>   Git, GitHub, CI/CD, Docker, Electron, Monaco Editor
-
-<br/>
-
-<img src="https://ghchart.rshah.org/f07a35/anshawasthy" alt="Contribution chart" width="100%" />
+<a href="https://ansh.awasthy.me"><img src="assets/footer.svg" alt="Ansh Awasthy" width="100%" /></a>
